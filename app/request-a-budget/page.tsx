@@ -157,7 +157,7 @@ export default function BudgetPage() {
         </div>
         <aside className="v-aside">
           <div className="v-asidecard">
-            <span className="v-small-label">{"WHAT HAPPENS NEXT"}</span>
+            <span className="v-small-label">{"What Happens Next"}</span>
             <div className="v-asiderow">
               <b>{"1 · We review it"}</b>
               <span>{"A senior estimator reads your request the same business day."}</span>
@@ -172,7 +172,7 @@ export default function BudgetPage() {
             </div>
           </div>
           <div className="v-asidecard">
-            <span className="v-small-label">{"PREFER TO TALK?"}</span>
+            <span className="v-small-label">{"Prefer to Talk?"}</span>
             <a href="mailto:bids@spconstructiongroup.com" style={{ fontSize: "15px", fontWeight: "600" }}>{"Bids@SPConstructionGroup.com"}</a>
             <a href="tel:+14433000338" style={{ fontSize: "15px", fontWeight: "600" }}>{"(443) 300-0338"}</a>
             <span className="v-muted" style={{ fontSize: "13px" }}>{"Privately held · Bonded and insured"}</span>

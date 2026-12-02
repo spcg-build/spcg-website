@@ -5,7 +5,7 @@ export default function ClosingCta() {
       <img src="/images/building-what-matters-wall.jpg" alt="Lobby wall reading Building What Matters" style={{ position: "absolute", right: "0", top: "0", width: "64%", height: "100%", objectFit: "cover", objectPosition: "30% 50%", display: "block", WebkitMaskImage: "linear-gradient(90deg, transparent 0%, #000 40%)", maskImage: "linear-gradient(90deg, transparent 0%, #000 40%)" }} />
       <div aria-hidden="true" style={{ position: "absolute", inset: "0", background: "linear-gradient(90deg, #161616 30%, rgba(22,22,22,0.75) 46%, rgba(22,22,22,0) 72%), linear-gradient(180deg, rgba(22,22,22,0) 60%, rgba(22,22,22,0.9) 100%)" }}></div>
       <div className="r-ctatext" style={{ position: "absolute", left: "120px", top: "0", bottom: "0", width: "600px", display: "flex", flexDirection: "column", justifyContent: "center", gap: "24px" }}>
-        <div style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "11px", fontWeight: "600", letterSpacing: "0.16em", textTransform: "uppercase", color: "#FFFFFF" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "13px", fontWeight: "600", letterSpacing: "0.01em", textTransform: "none", color: "#FFFFFF" }}>
           {"Now scheduling 2027 projects"}
         </div>
         <h2 style={{ filter: "drop-shadow(0 8px 12px rgba(0,0,0,0.55))", margin: "0", fontSize: "64px", fontWeight: "300", lineHeight: "1.02", letterSpacing: "-0.035em", color: "#ffffff" }}>

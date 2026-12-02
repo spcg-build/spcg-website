@@ -6,7 +6,7 @@ export default function Hero() {
       <div className="r-ht-pin">
       <div className="r-ht-grid">
         <div className="r-heroin r-ht-copy">
-          <div id="htEyebrow" style={{ fontSize: "11px", fontWeight: "600", letterSpacing: "0.16em", textTransform: "uppercase", color: "#FFFFFF" }}>
+          <div id="htEyebrow" style={{ fontSize: "13px", fontWeight: "600", letterSpacing: "0.01em", textTransform: "none", color: "#FFFFFF" }}>
             {"Commercial GC · MD · DC · VA · NC · MA · FL"}
           </div>
           <h1 id="htH1" className="r-h1" style={{ margin: "26px 0 0 0", fontSize: "clamp(34px, 3.3vw, 50px)", fontWeight: "300", lineHeight: "1.06", letterSpacing: "-0.035em", color: "#FFFFFF" }}>

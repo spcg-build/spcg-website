@@ -6,7 +6,7 @@ export default function Team() {
         <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
           <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
             <div style={{ width: "28px", height: "2px", borderRadius: "2px", background: "currentColor" }}></div>
-            <h2 style={{ margin: "0", fontSize: "12px", fontWeight: "600", letterSpacing: "0.16em", textTransform: "uppercase" }}>{"Our team"}</h2>
+            <h2 style={{ margin: "0", fontSize: "13px", fontWeight: "600", letterSpacing: "0.01em", textTransform: "none" }}>{"Our team"}</h2>
           </div>
           <p style={{ margin: "0", fontSize: "52px", fontWeight: "300", letterSpacing: "-0.03em", lineHeight: "1.05" }}>{"The people who run your project."}</p>
         </div>
@@ -18,7 +18,7 @@ export default function Team() {
       <div className="r-leadgrid" style={{ marginTop: "48px", display: "grid", gridTemplateColumns: "2fr 3fr 2fr", gap: "16px", alignItems: "stretch" }}>
         <div data-block="" style={{ background: "#FFFFFF", border: "1px solid #E5E5E5", borderRadius: "10px", padding: "26px 24px 28px 24px", display: "flex", flexDirection: "column", gap: "22px", boxSizing: "border-box", minWidth: "0" }}>
           <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
-            <span style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "11px", fontWeight: "600", letterSpacing: "0.16em", textTransform: "uppercase", color: "#111111" }}>
+            <span style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "13px", fontWeight: "600", letterSpacing: "0.01em", textTransform: "none", color: "#111111" }}>
               {"Leadership"}
             </span>
             <span style={{ fontSize: "13px", color: "#5A5A5A" }}>{"Construction, finance and business strategy"}</span>
@@ -54,7 +54,7 @@ export default function Team() {
         </div>
         <div data-block="" style={{ background: "#FFFFFF", border: "1px solid #E5E5E5", borderRadius: "10px", padding: "26px 24px 28px 24px", display: "flex", flexDirection: "column", gap: "22px", boxSizing: "border-box", minWidth: "0" }}>
           <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
-            <span style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "11px", fontWeight: "600", letterSpacing: "0.16em", textTransform: "uppercase", color: "#111111" }}>
+            <span style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "13px", fontWeight: "600", letterSpacing: "0.01em", textTransform: "none", color: "#111111" }}>
               {"Preconstruction & operations"}
             </span>
             <span style={{ fontSize: "13px", color: "#5A5A5A" }}>{"Estimating, field operations and project management"}</span>
@@ -103,7 +103,7 @@ export default function Team() {
         </div>
         <div data-block="" style={{ background: "#FFFFFF", border: "1px solid #E5E5E5", borderRadius: "10px", padding: "26px 24px 28px 24px", display: "flex", flexDirection: "column", gap: "22px", boxSizing: "border-box", minWidth: "0" }}>
           <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
-            <span style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "11px", fontWeight: "600", letterSpacing: "0.16em", textTransform: "uppercase", color: "#111111" }}>
+            <span style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "13px", fontWeight: "600", letterSpacing: "0.01em", textTransform: "none", color: "#111111" }}>
               {"Business development"}
             </span>
             <span style={{ fontSize: "13px", color: "#5A5A5A" }}>{"Your first call for a new project"}</span>

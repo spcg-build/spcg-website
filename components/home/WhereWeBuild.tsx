@@ -6,7 +6,7 @@ export default function WhereWeBuild() {
         <div style={{ display: "flex", flexDirection: "column", position: "relative", zIndex: "1" }}>
           <div style={{ display: "flex", alignItems: "center", gap: "12px", color: "#C9C9C9" }}>
             <div style={{ width: "28px", height: "2px", borderRadius: "2px", background: "#C9C9C9" }}></div>
-            <span style={{ fontSize: "12px", fontWeight: "600", letterSpacing: "0.16em" }}>{"WHERE WE BUILD"}</span>
+            <span style={{ fontSize: "13px", fontWeight: "600", letterSpacing: "0.01em" }}>{"Where We Build"}</span>
           </div>
           <p style={{ margin: "22px 0 0 0", fontSize: "48px", fontWeight: "300", lineHeight: "1.05", letterSpacing: "-0.03em", color: "#FFFFFF" }}>{"One team, building up and down the East Coast."}</p>
           <p style={{ margin: "18px 0 26px 0", fontSize: "15px", lineHeight: "1.65", color: "#C9C9C9" }}>{"A privately held commercial general contractor, licensed in several East Coast markets, with projects from Boston to Florida."}</p>

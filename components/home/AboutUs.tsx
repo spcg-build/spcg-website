@@ -4,7 +4,7 @@ export default function AboutUs() {
     <section className="r-pad r-aboutus" id="about" style={{ padding: "140px 120px 0 120px" }}>
       <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
         <div style={{ width: "28px", height: "2px", borderRadius: "2px", background: "currentColor" }}></div>
-        <h2 style={{ margin: "0", fontSize: "12px", fontWeight: "600", letterSpacing: "0.16em", textTransform: "uppercase" }}>{"About us"}</h2>
+        <h2 style={{ margin: "0", fontSize: "13px", fontWeight: "600", letterSpacing: "0.01em", textTransform: "none" }}>{"About us"}</h2>
       </div>
       <p style={{ margin: "20px 0 0 0", fontSize: "52px", fontWeight: "300", lineHeight: "1.05", letterSpacing: "-0.03em", maxWidth: "900px" }}>{"Built on Experience. Driven by Execution."}</p>
       <div className="r-aboutgrid" style={{ marginTop: "40px", display: "grid", gridTemplateColumns: "minmax(0, 1fr) minmax(0, 1fr)", gap: "64px" }}>

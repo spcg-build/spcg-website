@@ -91,7 +91,7 @@ export default function CareersPage() {
           </div>
         </div>
         <div className="v-benefits">
-          <span className="v-small-label">{"BENEFITS"}</span>
+          <span className="v-small-label">{"Benefits"}</span>
           <div className="v-chips">
             <span className="v-chip">{"Healthcare options"}</span>
             <span className="v-chip">{"401(k) retirement"}</span>

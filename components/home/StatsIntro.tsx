@@ -3,8 +3,8 @@ export default function StatsIntro() {
   return (
     <section className="r-overlap" style={{ position: "relative", display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0 0 0 120px" }}>
       <div id="serve" className="r-pills" style={{ paddingTop: "64px", width: "500px", display: "flex", flexDirection: "column", gap: "12px" }}>
-        <span style={{ display: "inline-flex", alignItems: "center", gap: "10px", fontSize: "11px", fontWeight: "600", letterSpacing: "0.16em", color: "#5A5A5A" }}>
-          {"TAILOR THIS SITE"}
+        <span style={{ display: "inline-flex", alignItems: "center", gap: "10px", fontSize: "13px", fontWeight: "600", letterSpacing: "0.01em", color: "#5A5A5A" }}>
+          {"Tailor This Site"}
         </span>
         <span className="r-tailor-l" style={{ fontSize: "24px", fontWeight: "300", lineHeight: "1.3", letterSpacing: "-0.01em" }}>{"Tell us what you’re building and who you are. We’ll show you what matters to you."}</span>
         <span className="r-tailor-s">{"Pick your project or role to see what matters to you."}</span>

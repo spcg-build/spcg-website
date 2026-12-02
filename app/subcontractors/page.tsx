@@ -209,7 +209,7 @@ export default function SubcontractorsPage() {
         </div>
         <aside className="v-aside">
           <div className="v-asidecard">
-            <span className="v-small-label">{"WHAT TO SEND"}</span>
+            <span className="v-small-label">{"What to Send"}</span>
             <div className="v-asiderow">
               <b>{"All subcontracts"}</b>
               <span>{"W-9 · Certificate of insurance · Licenses for your trade · Three references"}</span>
@@ -221,7 +221,7 @@ export default function SubcontractorsPage() {
             <span className="v-muted" style={{ fontSize: "13px" }}>{"Renewed once a year with your new COI."}</span>
           </div>
           <div className="v-asidecard">
-            <span className="v-small-label">{"DOCUMENT LIBRARY"}</span>
+            <span className="v-small-label">{"Document Library"}</span>
             <div className="v-doc">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#161616" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6l7-3z"></path>
@@ -244,7 +244,7 @@ export default function SubcontractorsPage() {
                 <path d="M8.8 12.2l2.2 2.2 4.2-4.4"></path>
               </svg>
               <span>{"Pay application template"}</span>
-              <span className="v-tag">{"XLSX"}</span>
+              <span className="v-tag">{"Xlsx"}</span>
             </div>
             <div className="v-doc">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#161616" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

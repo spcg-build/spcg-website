@@ -6,7 +6,7 @@ export default function Process() {
         <div>
           <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
             <div style={{ width: "28px", height: "2px", borderRadius: "2px", background: "currentColor" }}></div>
-            <h2 style={{ margin: "0", fontSize: "12px", fontWeight: "600", letterSpacing: "0.16em", textTransform: "uppercase" }}>{"Our process"}</h2>
+            <h2 style={{ margin: "0", fontSize: "13px", fontWeight: "600", letterSpacing: "0.01em", textTransform: "none" }}>{"Our process"}</h2>
           </div>
           <p className="r-p5-h">{"How we keep your job on track."}</p>
         </div>

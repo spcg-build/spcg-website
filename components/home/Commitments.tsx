@@ -6,7 +6,7 @@ export default function Commitments() {
       <div style={{ position: "relative", display: "flex", flexDirection: "column", gap: "16px" }}>
         <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
           <div style={{ width: "28px", height: "2px", borderRadius: "2px", background: "currentColor" }}></div>
-          <h2 style={{ margin: "0", fontSize: "12px", fontWeight: "600", letterSpacing: "0.16em", textTransform: "uppercase" }}>{"Our commitments"}</h2>
+          <h2 style={{ margin: "0", fontSize: "13px", fontWeight: "600", letterSpacing: "0.01em", textTransform: "none" }}>{"Our commitments"}</h2>
         </div>
         <p style={{ margin: "0", fontSize: "52px", fontWeight: "300", letterSpacing: "-0.03em", lineHeight: "1.05" }}>{"Promises you can hold us to, not adjectives."}</p>
       </div>
