@@ -18,15 +18,15 @@ export default function OwnerReporting() {
         <span style={{ fontSize: "11px", fontWeight: "600", letterSpacing: "0.14em", color: "#5A5A5A" }}>{"PAY APPLICATION #6"}</span>
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: "13px" }}>
           <span>{"This period"}</span>
-          <span style={{ fontWeight: "600" }}>{"[$ 186,400]"}</span>
+          <span style={{ fontWeight: "600" }}>{"$186,400"}</span>
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: "13px" }}>
           <span>{"Retainage held"}</span>
-          <span style={{ color: "#5A5A5A" }}>{"[$ 62,000]"}</span>
+          <span style={{ color: "#5A5A5A" }}>{"$62,000"}</span>
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: "13px" }}>
           <span>{"Balance to finish"}</span>
-          <span style={{ color: "#5A5A5A" }}>{"[$ 760,000]"}</span>
+          <span style={{ color: "#5A5A5A" }}>{"$760,000"}</span>
         </div>
         <div style={{ height: "70px" }}></div>
       </div>
@@ -36,7 +36,7 @@ export default function OwnerReporting() {
         <div className="r-fpanel" style={{ position: "absolute", left: "16%", right: "32px", bottom: "28px", padding: "16px 8px 14px 0", borderRadius: "10px", background: "rgba(14,15,16,0.78)", backdropFilter: "blur(8px)", WebkitBackdropFilter: "blur(8px)", border: "1px solid rgba(255,255,255,0.12)", boxShadow: "0 20px 40px rgba(0,0,0,0.35)" }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "0 0 12px 18px" }}><span style={{ fontSize: "11px", fontWeight: "600", letterSpacing: "0.14em", color: "#FFFFFF" }}>{"SAMPLE · FRIDAY UPDATE · WEEK 12"}</span><span style={{ display: "inline-flex", alignItems: "center", gap: "6px", fontSize: "12px", color: "#FFFFFF", paddingRight: "12px" }}><span style={{ width: "7px", height: "7px", borderRadius: "999px", background: "#FFFFFF" }}></span>{"On schedule"}</span></div>
           <div className="r-fgrid" style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))" }}>
-            <div className="r-ftile" style={{ display: "flex", flexDirection: "column", gap: "4px", padding: "4px 18px", borderLeft: "1px solid rgba(255,255,255,0.12)" }}><span style={{ fontSize: "10.5px", fontWeight: "600", letterSpacing: "0.12em", color: "#C9C9C9" }}>{"COMPLETE"}</span><span style={{ fontSize: "24px", fontWeight: "300", color: "#ffffff", whiteSpace: "nowrap" }}>{"62%"}</span><span style={{ fontSize: "12px", color: "#C9C9C9" }}>{"Week 12 of 20"}</span></div><div className="r-ftile" style={{ display: "flex", flexDirection: "column", gap: "4px", padding: "4px 18px", borderLeft: "1px solid rgba(255,255,255,0.12)" }}><span style={{ fontSize: "10.5px", fontWeight: "600", letterSpacing: "0.12em", color: "#C9C9C9" }}>{"BILLED"}</span><span style={{ fontSize: "24px", fontWeight: "300", color: "#ffffff", whiteSpace: "nowrap" }}>{"$1.24M"}</span><span style={{ fontSize: "12px", color: "#C9C9C9" }}>{"of $2.0M contract"}</span></div><div className="r-ftile" style={{ display: "flex", flexDirection: "column", gap: "4px", padding: "4px 18px", borderLeft: "1px solid rgba(255,255,255,0.12)" }}><span style={{ fontSize: "10.5px", fontWeight: "600", letterSpacing: "0.12em", color: "#C9C9C9" }}>{"DECISIONS DUE"}</span><span style={{ fontSize: "24px", fontWeight: "300", color: "#ffffff", whiteSpace: "nowrap" }}>{"3"}</span><span style={{ fontSize: "12px", color: "#C9C9C9" }}>{"Flooring due [Fri]"}</span></div><div className="r-ftile" style={{ display: "flex", flexDirection: "column", gap: "4px", padding: "4px 18px", borderLeft: "1px solid rgba(255,255,255,0.12)" }}><span style={{ fontSize: "10.5px", fontWeight: "600", letterSpacing: "0.12em", color: "#C9C9C9" }}>{"NEXT 2 WEEKS"}</span><span style={{ fontSize: "24px", fontWeight: "300", color: "#ffffff", whiteSpace: "nowrap" }}>{"3 items"}</span><span style={{ fontSize: "12px", color: "#C9C9C9" }}>{"Ceiling grid, paint, inspection"}</span></div>
+            <div className="r-ftile" style={{ display: "flex", flexDirection: "column", gap: "4px", padding: "4px 18px", borderLeft: "1px solid rgba(255,255,255,0.12)" }}><span style={{ fontSize: "10.5px", fontWeight: "600", letterSpacing: "0.12em", color: "#C9C9C9" }}>{"COMPLETE"}</span><span style={{ fontSize: "24px", fontWeight: "300", color: "#ffffff", whiteSpace: "nowrap" }}>{"62%"}</span><span style={{ fontSize: "12px", color: "#C9C9C9" }}>{"Week 12 of 20"}</span></div><div className="r-ftile" style={{ display: "flex", flexDirection: "column", gap: "4px", padding: "4px 18px", borderLeft: "1px solid rgba(255,255,255,0.12)" }}><span style={{ fontSize: "10.5px", fontWeight: "600", letterSpacing: "0.12em", color: "#C9C9C9" }}>{"BILLED"}</span><span style={{ fontSize: "24px", fontWeight: "300", color: "#ffffff", whiteSpace: "nowrap" }}>{"$1.24M"}</span><span style={{ fontSize: "12px", color: "#C9C9C9" }}>{"of $2.0M contract"}</span></div><div className="r-ftile" style={{ display: "flex", flexDirection: "column", gap: "4px", padding: "4px 18px", borderLeft: "1px solid rgba(255,255,255,0.12)" }}><span style={{ fontSize: "10.5px", fontWeight: "600", letterSpacing: "0.12em", color: "#C9C9C9" }}>{"DECISIONS DUE"}</span><span style={{ fontSize: "24px", fontWeight: "300", color: "#ffffff", whiteSpace: "nowrap" }}>{"3"}</span><span style={{ fontSize: "12px", color: "#C9C9C9" }}>{"Flooring due Friday"}</span></div><div className="r-ftile" style={{ display: "flex", flexDirection: "column", gap: "4px", padding: "4px 18px", borderLeft: "1px solid rgba(255,255,255,0.12)" }}><span style={{ fontSize: "10.5px", fontWeight: "600", letterSpacing: "0.12em", color: "#C9C9C9" }}>{"NEXT 2 WEEKS"}</span><span style={{ fontSize: "24px", fontWeight: "300", color: "#ffffff", whiteSpace: "nowrap" }}>{"3 items"}</span><span style={{ fontSize: "12px", color: "#C9C9C9" }}>{"Ceiling grid, paint, inspection"}</span></div>
           </div>
         </div>
       </figure>
@@ -61,7 +61,7 @@ export default function OwnerReporting() {
           <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
             <div style={{ display: "flex", justifyContent: "space-between", fontSize: "13px" }}>
               <span style={{ fontWeight: "600" }}>{"Billed to date vs contract"}</span>
-              <span style={{ color: "#5A5A5A" }}>{"[$ 1,240,000] of [$ 2,000,000]"}</span>
+              <span style={{ color: "#5A5A5A" }}>{"$1,240,000 of $2,000,000"}</span>
             </div>
             <div style={{ height: "10px", borderRadius: "6px", background: "#F7F5F2" }}>
               <div style={{ width: "58%", height: "10px", borderRadius: "6px", background: "#161616" }}></div>
@@ -71,7 +71,7 @@ export default function OwnerReporting() {
             <span style={{ fontSize: "12px", fontWeight: "600", letterSpacing: "0.1em", color: "#5A5A5A", paddingBottom: "6px" }}>{"DECISIONS DUE"}</span>
             <div style={{ display: "flex", justifyContent: "space-between", gap: "12px", padding: "10px 0", borderTop: "1px solid #E5E5E5", fontSize: "13px" }}>
               <span>{"Exam room flooring selection"}</span>
-              <span style={{ color: "#C96A1E", fontWeight: "600" }}>{"Due [Fri]"}</span>
+              <span style={{ color: "#C96A1E", fontWeight: "600" }}>{"Due Friday"}</span>
             </div>
             <div style={{ display: "flex", justifyContent: "space-between", gap: "12px", padding: "10px 0", borderTop: "1px solid #E5E5E5", fontSize: "13px" }}>
               <span>{"Reception millwork shop drawings"}</span>

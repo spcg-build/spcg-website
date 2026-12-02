@@ -60,7 +60,6 @@ export default function Footer() {
           <span style={{ fontSize: "11px", fontWeight: "600", letterSpacing: "0.14em", color: "#C9C9C9" }}>{"WORK"}</span>
           <a href="/#work" style={{ color: "#FFFFFF" }}>{"Projects"}</a>
           <a href="/#services" style={{ color: "#FFFFFF" }}>{"Services"}</a>
-          <a href="/#insights" style={{ color: "#FFFFFF" }}>{"Insights"}</a>
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: "10px", fontSize: "13px", minWidth: "150px" }}>
           <span style={{ fontSize: "11px", fontWeight: "600", letterSpacing: "0.14em", color: "#C9C9C9" }}>{"PARTNERS"}</span>

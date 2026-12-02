@@ -281,12 +281,12 @@ export default function SubcontractorsPage() {
                 <span className="v-card-d" style={{ color: "#C9C9C9" }}>{"With a conditional lien waiver and a current COI."}</span>
               </div>
               <div className="v-paystep">
-                <span className="v-paywhen">{"Within [5] days"}</span>
+                <span className="v-paywhen">{"Next"}</span>
                 <span className="v-card-t" style={{ color: "#fff" }}>{"PM review"}</span>
                 <span className="v-card-d" style={{ color: "#C9C9C9" }}>{"Percent complete confirmed against the field."}</span>
               </div>
               <div className="v-paystep">
-                <span className="v-paywhen">{"[Net X]"}</span>
+                <span className="v-paywhen">{"After approval"}</span>
                 <span className="v-card-t" style={{ color: "#fff" }}>{"Paid by ACH"}</span>
                 <span className="v-card-d" style={{ color: "#C9C9C9" }}>{"Direct deposit with a remittance email."}</span>
               </div>
