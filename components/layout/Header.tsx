@@ -12,6 +12,7 @@ export default function Header() {
           <a href="/#serve" style={{ color: "#FFFFFF", padding: "8px 14px" }}>{"Who we serve"}</a>
           <a href="/#approach" style={{ color: "#FFFFFF", padding: "8px 14px" }}>{"Approach"}</a>
           <a href="/#about" style={{ color: "#FFFFFF", padding: "8px 14px" }}>{"About"}</a>
+          <a href="/#insights" style={{ color: "#FFFFFF", padding: "8px 14px" }}>{"Insights"}</a>
         </nav>
         <div className="r-headlinks" style={{ display: "flex", gap: "20px", alignItems: "center", fontSize: "13px" }}>
           <a href="/careers/" style={{ color: "#C9C9C9" }}>{"Careers"}</a>
@@ -34,6 +35,7 @@ export default function Header() {
           <a href="/#approach">{"Approach"}</a>
           <a href="/#about">{"About"}</a>
           <a href="/#leadership">{"Our team"}</a>
+          <a href="/#insights">{"Insights"}</a>
         </nav>
         <div className="r-menusub">
           <a href="/careers/">{"Careers"}</a>
