@@ -7,35 +7,35 @@ export default function Footer() {
         <div className="r-platlist" style={{ flex: "1", display: "flex", flexWrap: "wrap", justifyContent: "flex-start", alignItems: "baseline", columnGap: "56px", rowGap: "20px" }}>
           <span style={{ display: "flex", alignItems: "baseline", gap: "10px" }}>
             <span style={{ fontSize: "28px", fontWeight: "600", letterSpacing: "-0.01em", whiteSpace: "nowrap", color: "#C9C9C9" }}>{"SPCG Systems"}</span>
-            <span style={{ fontSize: "13px", color: "#5A5A5A", whiteSpace: "nowrap" }}>{"Proprietary, built in-house"}</span>
+            <span style={{ fontSize: "13px", color: "#9A9A9A", whiteSpace: "nowrap" }}>{"Proprietary, built in-house"}</span>
           </span>
           <span style={{ display: "flex", alignItems: "baseline", gap: "10px" }}>
             <span style={{ fontSize: "28px", fontWeight: "600", letterSpacing: "-0.01em", whiteSpace: "nowrap", color: "#C9C9C9" }}>{"Procore"}</span>
-            <span style={{ fontSize: "13px", color: "#5A5A5A", whiteSpace: "nowrap" }}>{"Project management"}</span>
+            <span style={{ fontSize: "13px", color: "#9A9A9A", whiteSpace: "nowrap" }}>{"Project management"}</span>
           </span>
           <span style={{ display: "flex", alignItems: "baseline", gap: "10px" }}>
             <span style={{ fontSize: "28px", fontWeight: "600", letterSpacing: "-0.01em", whiteSpace: "nowrap", color: "#C9C9C9" }}>{"Sage"}</span>
-            <span style={{ fontSize: "13px", color: "#5A5A5A", whiteSpace: "nowrap" }}>{"Job-cost accounting"}</span>
+            <span style={{ fontSize: "13px", color: "#9A9A9A", whiteSpace: "nowrap" }}>{"Job-cost accounting"}</span>
           </span>
           <span style={{ display: "flex", alignItems: "baseline", gap: "10px" }}>
             <span style={{ fontSize: "28px", fontWeight: "600", letterSpacing: "-0.01em", whiteSpace: "nowrap", color: "#C9C9C9" }}>{"Togal.AI"}</span>
-            <span style={{ fontSize: "13px", color: "#5A5A5A", whiteSpace: "nowrap" }}>{"AI takeoffs"}</span>
+            <span style={{ fontSize: "13px", color: "#9A9A9A", whiteSpace: "nowrap" }}>{"AI takeoffs"}</span>
           </span>
           <span style={{ display: "flex", alignItems: "baseline", gap: "10px" }}>
             <span style={{ fontSize: "28px", fontWeight: "600", letterSpacing: "-0.01em", whiteSpace: "nowrap", color: "#C9C9C9" }}>{"Bluebeam"}</span>
-            <span style={{ fontSize: "13px", color: "#5A5A5A", whiteSpace: "nowrap" }}>{"Plan review"}</span>
+            <span style={{ fontSize: "13px", color: "#9A9A9A", whiteSpace: "nowrap" }}>{"Plan review"}</span>
           </span>
           <span style={{ display: "flex", alignItems: "baseline", gap: "10px" }}>
             <span style={{ fontSize: "28px", fontWeight: "600", letterSpacing: "-0.01em", whiteSpace: "nowrap", color: "#C9C9C9" }}>{"BuildingConnected"}</span>
-            <span style={{ fontSize: "13px", color: "#5A5A5A", whiteSpace: "nowrap" }}>{"Bid management"}</span>
+            <span style={{ fontSize: "13px", color: "#9A9A9A", whiteSpace: "nowrap" }}>{"Bid management"}</span>
           </span>
           <span style={{ display: "flex", alignItems: "baseline", gap: "10px" }}>
             <span style={{ fontSize: "28px", fontWeight: "600", letterSpacing: "-0.01em", whiteSpace: "nowrap", color: "#C9C9C9" }}>{"Buildr"}</span>
-            <span style={{ fontSize: "13px", color: "#5A5A5A", whiteSpace: "nowrap" }}>{"Client relationships"}</span>
+            <span style={{ fontSize: "13px", color: "#9A9A9A", whiteSpace: "nowrap" }}>{"Client relationships"}</span>
           </span>
           <span style={{ display: "flex", alignItems: "baseline", gap: "10px" }}>
             <span style={{ fontSize: "28px", fontWeight: "600", letterSpacing: "-0.01em", whiteSpace: "nowrap", color: "#C9C9C9" }}>{"Snowflake"}</span>
-            <span style={{ fontSize: "13px", color: "#5A5A5A", whiteSpace: "nowrap" }}>{"Data warehouse"}</span>
+            <span style={{ fontSize: "13px", color: "#9A9A9A", whiteSpace: "nowrap" }}>{"Data warehouse"}</span>
           </span>
         </div>
       </div>
