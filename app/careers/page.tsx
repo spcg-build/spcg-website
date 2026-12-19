@@ -29,8 +29,8 @@ export default function CareersPage() {
             {"Careers"}
           </span>
           <h1 className="v-h1">
-            {"Help build a general contractor "}
-            <span className="r-steel">{"from the ground up."}</span>
+            {"Build your career "}
+            <span className="r-steel">{"with a growing commercial GC."}</span>
           </h1>
           <p className="v-lede">{"We're a growing team of builders who want real responsibility, modern tools and leaders who answer the phone. Your work shapes the company, not just the job."}</p>
           <div className="v-actions">

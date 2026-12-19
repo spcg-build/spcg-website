@@ -4,7 +4,7 @@ export default function TrustBand() {
     <section className="r-trust2" aria-label="At a glance">
       <div className="r-trust-stats">
         <div className="r-trust-s"><b>{"25+ years"}</b><span>{"of leadership experience"}</span></div>
-        <div className="r-trust-s"><b>{"Boston to Florida"}</b><span>{"active East Coast markets, now building in Florida"}</span></div>
+        <div className="r-trust-s"><b>{"Boston to Florida"}</b><span>{"active East Coast markets, expanding into Florida"}</span></div>
         <div className="r-trust-s"><b>{"Every Friday"}</b><span>{"owner report on schedule, budget and decisions"}</span></div>
       </div>
       <ul className="r-trust-creds">

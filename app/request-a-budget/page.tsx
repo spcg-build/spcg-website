@@ -66,6 +66,10 @@ export default function BudgetPage() {
                   <span>{"Hospitality"}</span>
                 </label>
                 <label className="v-check">
+                  <input type="radio" name="type" value="Multifamily" />
+                  <span>{"Multifamily"}</span>
+                </label>
+                <label className="v-check">
                   <input type="radio" name="type" value="Other" />
                   <span>{"Other"}</span>
                 </label>
