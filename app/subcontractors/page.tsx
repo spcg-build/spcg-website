@@ -43,7 +43,7 @@ export default function SubcontractorsPage() {
           <div className="v-step">
             <span className="v-num">{"1"}</span>
             <span className="v-card-t">{"Prequalify"}</span>
-            <span className="v-card-d">{"Tell us your trades, regions and recent work. It takes a few minutes."}</span>
+            <span className="v-card-d">{"Tell us your trades, regions and recent work. About [15] minutes."}</span>
           </div>
           <div className="v-step">
             <span className="v-num">{"2"}</span>
@@ -215,7 +215,7 @@ export default function SubcontractorsPage() {
               <span>{"W-9 · Certificate of insurance · Licenses for your trade · Three references"}</span>
             </div>
             <div className="v-asiderow">
-              <b>{"Larger subcontracts"}</b>
+              <b>{"Subcontracts over [$250,000]"}</b>
               <span>{"EMR letter · OSHA 300A, 3 years · Surety letter or financial statement"}</span>
             </div>
             <span className="v-muted" style={{ fontSize: "13px" }}>{"Renewed once a year with your new COI."}</span>

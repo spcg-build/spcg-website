@@ -25,11 +25,11 @@ export default function AccessibilityPage() {
       </section>
       <section className="v-wrap v-sec" style={{ maxWidth: "820px" }}>
         <h2 style={h3}>{"Our approach"}</h2>
-        <p style={p}>{"We work to make this site meet the Web Content Accessibility Guidelines (WCAG) 2.1, Level AA. That work includes:"}</p>
+        <p style={p}>{"We design and build this site to meet the Web Content Accessibility Guidelines (WCAG) 2.1, Level AA. That includes:"}</p>
         <ul style={{ paddingLeft: "20px", margin: "0 0 14px 0" }}>
           <li style={li}>{"Text alternatives for meaningful images"}</li>
           <li style={li}>{"Keyboard access to menus, pop-ups and forms, with a visible focus outline"}</li>
-          <li style={li}>{"Color contrast checked against AA levels for text"}</li>
+          <li style={li}>{"Color contrast that meets AA levels for text"}</li>
           <li style={li}>{"Pages that work when zoomed and on small screens"}</li>
           <li style={li}>{"Reduced motion for visitors who turn it on in their device settings"}</li>
         </ul>
