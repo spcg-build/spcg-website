@@ -41,7 +41,7 @@ export default function Footer() {
       </div>
       <div className="r-pad r-footcols" style={{ padding: "56px 120px 0 120px", display: "flex", gap: "40px", justifyContent: "space-between" }}>
         <div style={{ flex: "1 1 320px", display: "flex", flexDirection: "column", gap: "16px" }}>
-          <img src="/images/spcg-wordmark-v2-chrome.png" alt="SP Construction Group" style={{ height: "48px", width: "auto", alignSelf: "flex-start" }} />
+          <img src="/images/spcg-wordmark-v2-chrome-3d.png" alt="SP Construction Group" width="1341" height="421" style={{ height: "56px", width: "auto", alignSelf: "flex-start" }} />
           <span style={{ fontSize: "13px", lineHeight: "1.6", color: "#C9C9C9" }}>
             <a href="mailto:bids@spconstructiongroup.com" style={{ color: "inherit" }}>{"Bids@SPConstructionGroup.com"}</a>
             <br />

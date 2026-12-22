@@ -737,3 +737,4 @@ footer{background:#161616!important;background-image:none!important}
 p,li,blockquote{text-wrap:pretty}
 @media (min-width:1101px){.v-hero-photo img{-webkit-mask-image:linear-gradient(90deg,transparent 0%,transparent 14%,rgba(0,0,0,.18) 30%,rgba(0,0,0,.65) 50%,#000 70%)!important;mask-image:linear-gradient(90deg,transparent 0%,transparent 14%,rgba(0,0,0,.18) 30%,rgba(0,0,0,.65) 50%,#000 70%)!important}}
 .v-hero-ph .v-lede,.v-hero-ph .v-h1{text-shadow:0 1px 18px rgba(22,22,22,.85)}
+
